@@ -1,7 +1,2 @@
-var b =30;  // global scope variable
-console.log(b);
-{
-    var b = 40;  
-    console.log(b);
-}
-console.log(b);
+let arr3=[...arr , ...arr2] 
+console.log("New Array",arr3)
