@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .pic{
+            margin: 10px;
+        }
+       img {
+            height: 400px;
+            width: 600px;
+            margin: 20px 20px;
+            border: 3px solid #ff1020;
+            border-radius: 10vh;
+            animation: reverse;
+        }
+        .sk{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #skj{
+            background-color: aqua;
+        }
+        #skj:hover{
+            background-color: chocolate ;
+        }
+        .last > p {
+            color: blue;
+        }
+        li:nth-child(2) {
+            color: red;
+
+        }
+        li:first-child{
+            color: green;
+        }
+        li:last-child{
+            color: Orange;
+        }
+        li:nth-child(even){
+            background-color: rgb(238, 213, 144);
+        }
+        li:nth-child(odd){
+            background-color: lightgray;
+        }
+    </style>
+</head>
+<body>
+    <div class="pic">
+    <img src="dol.jpg" alt="Fish">
+    </div>
+    <div id="skj">
+    <h3>&gt My Audio Playlist</h3>
+    <audio src="Kabira(slowed&reverved).mp3" controls></audio>
+    </div>
+    <br>
+    <div>
+     <h3>&gt Youtube Playlist</h3>   
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/1L420xXpDTg?si=cxzQITfFH-NVxQkZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="sk" >
+     <h3>&gt About Me</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<b><i>Shwet Kamal Jha</i></b> Error veniam molestiae ducimus quibusdam accusamus atque minus ab quidem quae hic nam aliquam ipsam rerum, ullam distinctio corporis recusandae molestias nemo nulla dolorem consequuntur. Numquam laboriosam obcaecati quod! Ipsa cum fugit quas dolor explicabo aliquid odit praesentium soluta pariatur necessitatibus amet aliquam, non odio quasi fugiat suscipit commodi. Porro dolorem alias iste repellendus ratione asperiores libero odio quae reprehenderit, quisquam beatae, corporis nihil animi eveniet est aspernatur modi dolore ex, incidunt autem doloremque possimus provident cum. Ducimus officia sunt delectus voluptatum accusantium dolores culpa repudiandae? Quos maiores culpa est amet quibusdam?</p>
+    </div>
+    <div class="last">
+         <p>
+            Direct Child (Blue & Green)
+        </p>
+    <section>
+        <p>
+                Nested Child (Blue Only)
+        </p>
+        </section>
+    </div>
+    <ul>
+        <li>Fish</li>
+        <li>Dolphin</li>
+        <li>Octopus</li>
+        <li>Star</li>
+        <li>Crocodile</li>
+        <li>Snake</li>
+        <li>Turtle</li>
+        <li>Hippo</li>
+    </ul>
+</body>
+</html>

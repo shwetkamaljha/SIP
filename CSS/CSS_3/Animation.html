@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .para{
+           animation: move 2s ease infinite;
+        }
+        @keyframes move{
+            from { 
+                transform: translate(0);
+
+            }
+            to{ 
+                transform: translate(300);
+
+            }
+        }
+        
+        .vw{
+            /* text-align:centre; */
+            text-align:  center;
+            margin: 50%;
+        }
+        .box
+        {
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            border-radius: 100%;
+            border-bottom-color: transparent;
+            animation: moveBox 1.5s ease-in-out infinite;
+        }
+         @keyframes moveBox{
+            0%{ 
+                transform: translateY(0);
+
+            }
+            50%{ 
+                transform: translateY(-50px);
+
+            }
+            100%{
+                transform: translateY(0);
+      
+            }
+        }
+    </style>
+</head>
+<body>
+   <div class="vw">
+    <p class="para">Samasung Galaxy</p>
+     </div>
+
+     <div class="box">
+     </div>
+</body>
+</html>

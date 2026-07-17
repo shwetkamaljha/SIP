@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container1{
+        display: grid;
+       /* grid-template-rows:  */
+        grid-template-columns: 
+        /* 200px 200px 200px; */
+        1fr 2fr 1fr 3fr;
+        gap: 10px;
+        /* margin: 20px; */
+        justify-items: center; /*Items align horizantally inside their respective grid cells.*/
+    }
+      .container2{
+        display: grid;
+       grid-template-rows: 
+        /* grid-template-columns:  */
+        /* 200px 200px 200px; */
+        1fr 2fr 1fr 3fr;
+        gap: 10px;
+        align-items: center; /*Items align vertically inside their respective grid cells. */
+
+    }
+    .container3{
+        display: grid;
+        grid-template-columns:
+        repeat(4,1fr);
+        gap: 10px;
+
+    }
+    .container4{
+        display: grid;
+        grid-template-columns:
+        repeat(auto-fit , minmax(200px , 1fr));
+        gap: 10px;
+
+    }
+    .box{
+        border: 2px solid black;
+        background: #4dd8b8;
+        
+    }
+    </style>
+</head>
+<body>
+    <h3>Example of grid-template-columns: 
+ </h3>
+    <div class="container1">
+        <div class="box">Hello World.</div>
+        <div class="box">Sage University Indore.</div>
+        <div class="box">Bihar</div>
+        <div class="box">Master of Computer Application..........................</div>
+
+    </div>
+     <h3>Example of grid-template-rows: 
+ </h3>
+        <div class="container2">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+
+    </div>
+     <h3>shortcurt: 
+ </h3>
+        <div class="container3">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+
+    </div>
+     <h3>Understanding minmax(): 
+ </h3>
+    <div class="container4">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+
+    </div>
+</body>
+</html>

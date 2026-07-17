@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button1:hover{
+            background-color: chocolate;
+            /* transition: background-color  1s ; */
+            /* transform: translate(50px , 20px); */
+            transform: scale(5.5);
+            
+
+            transition-duration: 2s;
+            transition-timing-function: ease-in;
+            /* ease
+            ease-out
+            ease-in-out */
+
+
+
+        }
+          .button2:hover{
+            background-color: chocolate;
+            /* transition: background-color  1s ; */
+            transform: translateX(300px) scale(5.5);
+            transform: rotate(360deg) scale(5.5);
+            /* transform: scale(5.5); */
+            
+
+            transition-duration: 2s;
+            /* transition-timing-function: 5s; */
+
+        }
+        .button3:hover{
+            background-color: chocolate;
+            /* transition: background-color  1s ; */
+            /* transform: translateX(300px) scale(5.5); */
+            /* transform: rotate(360deg) scale(5.5); */
+            transform: skewX(90deg) scale(5.5);
+            
+
+            transition-duration: 4s;
+          
+        }
+        .button4:hover{
+            background-color: chocolate;
+             transform: 
+           translateX(50px)
+           rotate(50deg)
+           scale(3)
+           skewX(50deg) ;
+           transition-duration: 2s;
+        }
+
+
+        .vw{
+            /* text-align:centre; */
+            text-align:  center;
+            margin: 50%;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="vw">
+        <button class="button1">submit</button>
+    </div>
+    <div class="vw">
+        <button class="button2">Final</button>
+    </div>
+    <div class="vw">
+        <button class="button3">Refresh</button>
+    </div>
+    <div class="vw">
+        <button class="button4">Save&Next</button>
+    </div>
+</body>
+</html>
