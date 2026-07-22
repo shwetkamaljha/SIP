@@ -16,8 +16,11 @@ console.log(resume["course"])
 resume.greet();
 
 
-//callback function : Calling a function inside another function
+//callback function : Calling a function inside another function .
 
+//High Order Function : A higher-order function is a function that takes another function as an argument or returns a function.
+
+// reduce() , map() , filter()  - high order function
 function greet(){
     console.log("Hello")
 }
