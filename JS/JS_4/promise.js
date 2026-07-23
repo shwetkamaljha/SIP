@@ -99,8 +99,7 @@ connection()
 
 function login(email , password){
 return new Promise((res, rej) =>{
-        console.log("Apke credentials verify ho rahe hai... thoda wait karen!!!");
-
+      console.log("Apke credentials verify ho rahe hai... thoda wait karen!!!");
       setTimeout(() =>{
         if(email=="test@gmail.com" && password == "123"){
             res(
