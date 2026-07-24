@@ -1,4 +1,4 @@
-//Function Hoisting
+//Function Hoisting :- Function Hoisting means a function can be used before its declaration because JavaScript moves the function declaration to the top.
 greet()
 function greet() {
     console.log("hello")
@@ -12,7 +12,7 @@ let age = 20 ;
 
 console.log(name);
 var name= "Sameer";
-//for var keyword output is
+//for var keyword output is undefined
 //Declartion is hoisted but the value assignment is not 
 
 

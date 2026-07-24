@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <h1>Hello Guys</h1>
+    </div>
+
+     <div class="city">
+        <p>We are present in Indore.</p>
+    </div>
+    <ul id="mysir">
+        <li>Sameer</li>
+        <li>Dhruv</li>
+        <li>Naman</li>
+
+    </ul>
+    <script>
+        // Element Selector --outdated way
+
+        // const ids = document.getElementById("container")
+        // console.log(ids)
+        // console.log(document.getElementsByTagName("h1"))
+
+        // const c1 = document.getElementsByClassName("city")
+        // console.log("c1")
+
+
+// <!--   QuerySelector ---ModernWay    -->
+        console.log(document.querySelector("#container"))
+        console.log(document.querySelector(".city"))
+        console.log(document.querySelector("h1"))
+        const ids =document.querySelector("h1")
+        ids.style.color = "red"
+        console.log(document.querySelector("#mysir"))
+        console.log(document.querySelectorAll("li")) // querySelectorAll to select all the list 
+        const lap =  document.querySelector("ul")
+         lap.style.color = "#ff1040"
+         lap.style.fontSize = "50px"
+         lap.style.backgroundColor = "#ffff10"
+         
+
+
+
+
+    </script>
+</body>
+</html>

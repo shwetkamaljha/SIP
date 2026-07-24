@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <button class="inc">Inc</button>
+        <h>0</h>
+        <button class="dec">Dec</button>
+    </div>
+    <script>
+        const inc = document.querySelector(".inc")
+        console.log(inc)
+         const dec = document.querySelector(".dec")
+        console.log(dec)
+         const cnt = document.querySelector("h")
+        console.log(cnt)
+
+        inc.addEventListener('click' , ()=>{
+         console.log("clicked")
+         console.log(cnt.innerHTML)
+         cnt.innerHTML = Number(cnt.innerHTML) + 1
+        })
+
+         dec.addEventListener('click' , ()=>{
+            if(cnt.innerHTML>0) {
+         cnt.innerHTML = Number(cnt.innerHTML) - 1
+            }
+         console.log(cnt.innerHTML)
+        
+        //  console.log(cnt.innerText) we will use innerText to take the content of span tag.
+ 
+
+        })
+        
+    </script>
+</body>
+</html>

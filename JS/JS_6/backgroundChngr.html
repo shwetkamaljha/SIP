@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Dashing World</h1>
+    <div class="btns">
+        <button class="red">Red</button>
+        <button class="blue">Blue</button>
+        <button class="baby">Baby Pink</button>
+    </div>
+    <script>
+        //   const red = document.querySelector(".red")
+        //   const blue = document.querySelector(".blue")
+        //   const baby = document.querySelector(".baby")
+          const btn = document.querySelector(".btns")
+          
+        //   red.addEventListener("click" , (a)=>{
+        //       document.body.style.backgroundColor ="red"
+        //   })
+
+        //    blue.addEventListener("click" , (a)=>{
+        //       document.body.style.backgroundColor ="blue"
+        //   })
+
+        //    baby.addEventListener("click" , (a)=>{
+        //       document.body.style.backgroundColor ="#FFC2C2"
+        //   })
+
+        btn.addEventListener("click" , (shwet)=>{
+              console.log(shwet.target)
+              let data = shwet.target;
+              if(data.classList.contains("red")){
+                // console.log("hello")
+                localStorage.setItem("savedColor" ,"red")
+                localStorage.setItem("savedColor" , "red")
+                document.body.style.backgroundColor="red";
+              } else if (data.classList.contains("blue")){
+               localStorage.setItem("savedColor" , "blue")
+              document.body.style.backgroundColor="blue"
+            }else if (data.classList.contains("baby")){
+                localStorage.setItem("savedColor" , "#FFC2C2")
+              document.body.style.backgroundColor="#FFC2C2"
+            }
+        })
+        let previousColor = localStorage.getItem("savedColor")
+        if(previousColor){
+            document.body.style.backgroundColor = previousColor
+        }
+    </script>
+</body>
+</html>
