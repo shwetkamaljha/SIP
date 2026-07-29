@@ -1,0 +1,7 @@
+Express.js: It acts as a toolset that saves time by abstracting Node's complex boilerplate code. It provides built-in mechanisms for URL routing, HTTP request/response handling, and middleware integration
+
+
+//npm init -y : Node Package Manager Initialisation
+
+
+// nodemon automatically restarts the network
