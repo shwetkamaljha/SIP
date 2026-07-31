@@ -21,7 +21,7 @@
       
           async function loadTodos() {
             try{
-                let {data} = await axios.get('/todos');
+                let {data} = await axios.get('/api/todos');
                 console.log(data);
                 updateTodo(data);
             }
@@ -39,7 +39,7 @@
                 let task = btns.parentElement.previousElementSibling.innerText;
 
                 // let {data} = await axios.get(`/increase?work=${task}`)
-                let {data} = await axios.put('/increase', {work: task})
+                let {data} = await axios.put('/api/increase', {work: task})
                 updateTodo(data);
             }
             else if (btns.classList.contains('downBtn')){
@@ -47,7 +47,7 @@
                 let task = btns.parentElement.previousElementSibling.innerText;
 
                 // let {data} = await axios.get(`/decrease?work=${task}`)
-                let {data} = await axios.patch('/decrease', {work: task})
+                let {data} = await axios.patch('/api/decrease', {work: task})
                 updateTodo(data);
             }
        else if (btns.classList.contains('delBtn')){
@@ -55,7 +55,7 @@
                 let task = btns.parentElement.previousElementSibling.innerText
 
                 // let {data} = await axios.get(`/delete?work=${task}`)
-                let {data} = await axios.delete('/delete', {data: {work: task}});
+                let {data} = await axios.delete('/api/delete', {data: {work: task}});
                 updateTodo(data);
             }
           })
@@ -67,7 +67,7 @@
 
          btn.addEventListener("click", async () => {
         let task = inp.value;
-        let { data } = await axios.post('/addtask',{work:task}); // axios is the method of sending data to the backend on addtask path through work key
+        let { data } = await axios.post('/api/addtask',{work:task}); // axios is the method of sending data to the backend on addtask path through work key
         console.log(data);
 
         updateTodo(data)

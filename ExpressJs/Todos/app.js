@@ -10,7 +10,7 @@ app.use(express.json())
 const todosRoutes = require ('./routes/todosRoutes')
 
 
-app.use('/',todosRoutes)
+app.use('/api',todosRoutes)
 
 
 app.listen(port , () =>{ // starts the server and makes it ready to accept requests on the given port.
