@@ -2,6 +2,19 @@ Express.js: It acts as a toolset that saves time by abstracting Node's complex b
 
 
 //npm init -y : Node Package Manager Initialisation
-
+//npm install express 
+//nodemon app.js
 
 // nodemon automatically restarts the network
+
+//to stop nodemon ctrl+c
+
+//npm install router 
+
+//Rest API concept
+
+//put --to update ----- to access input in ExpressJs use req.body
+//patch -- partial updata ------ to access input in ExpressJs use req.body
+//get -- to access data ---- to access input in ExpressJs use req.query
+//post -- provides data to backend  ----- to access input in ExpressJs use req.body
+//delete -- delete data from backend ----- to access input in ExpressJs use req.body
