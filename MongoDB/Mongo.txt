@@ -1,0 +1,153 @@
+// create 'data' folder in current folder
+
+// open terminal and write this command, this will start server--> mongod --dbpath=data
+
+
+// open another terminal and write this command, this will start mongosh shell which will communicate with mongodb--> mongosh
+
+
+// on mongosh terminal create database or if the database has already created then we will enter in this database
+
+> use sunstone
+
+
+> show dbs
+
+
+//to create collection
+
+> db.createCollection('BCA')
+
+//db.MCA.find() --> to see the all info of a specific collection
+
+
+
+> show collections
+
+
+> db.BCA.insertOne({
+    name: "Tanay Dewang",
+    rollNo: 007,
+    age: 20,
+    sem: "5th",
+    cgpa: 8.8
+})
+
+
+> db.MCA.insertMany([
+{
+ name: "Tanay Dewang",
+ rollNo: 007,
+ age: 20,
+ sem: "5th",
+ cgpa: 8.8
+ },
+{
+ name: "Aayush Lilhare",
+ rollNo: 0113,
+ sem: "5th",
+ age: 20,
+ cgpa: 8.9
+ },
+{
+ name: "Naveshwar pathak",
+ rollNo: 30697,
+ sem: "5th",
+ age: 20,
+ cgpa: 8.91
+ },
+{
+ name: "Vishal Koshal",
+ rollNo: 0095,
+ sem: "5th",
+ age: 20,
+ cgpa: 9.01
+ }
+]
+)
+
+//To show the all records of a collection in DB
+> db.MCA.find()
+
+
+db.BCA.findOne({
+  name: "Tanay"
+});
+
+db.BCA.find({
+  age: 22
+});
+
+
+// 1. Age Greater Than 20
+db.BCA.find({
+  age: {
+    $gt: 20
+  }
+});
+
+
+// 2. Age Less Than 25
+db.BCA.find({
+  age: {
+    $lt: 25
+  }
+});
+
+
+// Match Any Condition ($or)
+db.students.find({
+  $or: [
+    { age: 20 },
+    { cgpa: 9 }
+  ]
+});
+
+
+// Update one 
+db.students.updateOne(
+{ name: "Tanay" },
+{
+$set: { age: 20 }
+}
+);
+
+
+// Update multiple 
+db.students.updateMany(
+{},
+{
+$set: { country: "India" }
+}
+);
+
+
+
+// Increment Example
+db.students.updateOne(
+  { name: "Tanay" },
+  { $inc: { age: 1 } }
+);
+
+
+// Delete One Document
+db.students.deleteOne(
+  { name: "Aayush Lilhare" }
+);
+
+
+
+// Delete Multiple of document
+db.students.deleteMany({
+  course:"MERN"
+});
+
+// Delete All document
+db.students.deleteMany({});
+
+
+// Drop Collection -- Removes the entire collection from the database, including all of its documents and indexes.
+db.students.drop();
+
+// Drop Database -- Completely deletes the currently selected database, removing all its collections and metadata.
+db.dropDatabase();

@@ -1,3 +1,4 @@
+// ExpressJs creates the server 
 Express.js: It acts as a toolset that saves time by abstracting Node's complex boilerplate code. It provides built-in mechanisms for URL routing, HTTP request/response handling, and middleware integration
 
 
@@ -18,3 +19,16 @@ Express.js: It acts as a toolset that saves time by abstracting Node's complex b
 //get -- to access data ---- to access input in ExpressJs use req.query
 //post -- provides data to backend  ----- to access input in ExpressJs use req.body
 //delete -- delete data from backend ----- to access input in ExpressJs use req.body
+
+//Method of create a server 
+
+const express = require('express');
+const app = express();
+const PORT = 8000;
+
+
+
+
+app.listen(PORT , () => {
+     console.log("Server is listening at : {PORT}")
+})
